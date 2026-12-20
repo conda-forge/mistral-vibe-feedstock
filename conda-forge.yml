@@ -1,5 +1,5 @@
 bot:
-  inspection: update-grayskull
+  inspection: update
 conda_build_tool: rattler-build
 conda_install_tool: pixi
 github:
@@ -9,8 +9,8 @@ conda_build:
   error_overlinking: true
 conda_forge_output_validation: true
 noarch_platforms:
-  - linux_64
-  - win_64
-  - osx_arm64
+- linux_64
+- win_64
+- osx_arm64
 provider:
   osx_arm64: default
